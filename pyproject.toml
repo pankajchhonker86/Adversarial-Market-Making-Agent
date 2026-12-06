@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools==65.5.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adversarial-market-making-agent"
+version = "1.0.0"
+description = "Adversarial Market-Making Agent resilient against toxic order flow, spoofing, and adverse selection (Yubi Engineering Campus Challenge - Problem 3)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy==2.2.4",
+]
+
+[project.optional-dependencies]
+test = [
+    "pytest==8.3.5",
+]
+
+[project.scripts]
+amm-run = "src.main:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
