@@ -1,6 +1,6 @@
 **Submission Header:** Problem 3 – Adversarial Market-Making Agent
 **Candidate Name:** Pankaj Chhonker
-**Institution & Roll Identifier:** [College Name | Roll Number]
+**Institution & Roll Identifier:** VIT Bhopal | 23BCY10137
 **GitHub Repository Link:** https://github.com/pankajchhonker86/Adversarial-Market-Making-Agent
 **Target Commit Hash:** [See frozen submission commit via `git rev-parse HEAD`]
 
